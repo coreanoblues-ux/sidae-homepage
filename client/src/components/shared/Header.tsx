@@ -289,6 +289,12 @@ export function Header() {
               alt="시대영재 학원"
               className="h-8 sm:h-9 w-auto object-contain"
             />
+            <span
+              className="self-end text-[9px] sm:text-[11px] leading-tight text-muted-foreground whitespace-nowrap"
+              data-testid="text-academy-registration"
+            >
+              학원설립<br className="sm:hidden" /> 제6779호
+            </span>
           </Link>
 
           {/* Desktop Navigation */}
