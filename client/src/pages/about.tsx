@@ -8,7 +8,7 @@ export default function About() {
   // SEO 메타태그 — 학원 소개
   useSEO({
     title: "봉선동 영어학원 시대영재 × 페이지원 영어학원 — 원장 & 강사진 소개",
-    description: "우리는 영어를 가르치지만, 아이들은 더 나은 내일의 한 페이지를 써 내려갑니다. 시대영재 × 페이지원 영어학원 강사 소개 — 강남영단기 1타강사·해커스 50만뷰 인기강사 출신 원장 직강. 광주 남구 봉선동 영어학원.",
+    description: "우리는 영어를 가르치지만, 아이들은 더 나은 내일의 한 페이지를 써 내려갑니다. 시대영재 × 페이지원 영어학원 강사 소개 — 강남영단기·해커스 인기강사 출신 원장 직강. 광주 남구 봉선동 영어학원.",
     ogUrl: "https://www.sidae-edu.com/about",
   });
 
@@ -32,7 +32,7 @@ export default function About() {
                 아이들은 <span className="tagline-serif-emph text-transparent bg-clip-text bg-gradient-to-r from-[#FF6B00] to-orange-300">더 나은 내일의 한 페이지</span>를 써 내려갑니다.
               </p>
               <p className="text-xl lg:text-2xl text-gray-200 mb-8 leading-relaxed">
-                강남영단기 1타강사, 해커스 50만뷰+ 인기강사, TOEIC 990점<br />
+                강남영단기 강사, 해커스 인기강사, TOEIC 990점<br />
                 캐나다국적 원장이 직접 지도하는 중고등부 입시영어 전문교육
               </p>
               <Button 
@@ -116,7 +116,7 @@ export default function About() {
                   대형 학원 강사
                 </h3>
                 <p className="text-muted-foreground mb-4">
-                  강남영단기 1타강사, 해커스 50만뷰+ 인기강사
+                  강남영단기 강사, 해커스 인기강사
                 </p>
                 <Badge variant="secondary" className="bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-200">
                   검증된 강의력

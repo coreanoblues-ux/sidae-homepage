@@ -48,7 +48,7 @@ export default function Landing() {
   // SEO 메타태그 — 홈
   useSEO({
     title: "봉선동 영어학원 | 시대영재 X 페이지원 영어학원 — 우리는 영어를 가르치지만, 아이들은 더 나은 내일의 한 페이지를 써 내려갑니다",
-    description: "우리는 영어를 가르치지만, 아이들은 더 나은 내일의 한 페이지를 써 내려갑니다. 시대영재 X 페이지원 영어학원 — 강남영단기 1타·해커스 인기강사 출신 원장 직강. 광주 남구 봉선동 중고등 내신·수능 영어 전문.",
+    description: "우리는 영어를 가르치지만, 아이들은 더 나은 내일의 한 페이지를 써 내려갑니다. 시대영재 X 페이지원 영어학원 — 강남영단기·해커스 인기강사 출신 원장 직강. 광주 남구 봉선동 중고등 내신·수능 영어 전문.",
     ogUrl: "https://www.sidae-edu.com/",
   });
 
@@ -154,8 +154,8 @@ export default function Landing() {
       image: "/images/정우석.jpg?v=2",
       credentials: [
         "캐나다 Bishop's University 학사 졸업",
-        "(전) 해커스 인강 50만뷰+ 인기강사",
-        "(전) 강남 영단기 1타강사",
+        "(전) 해커스 인강 인기강사",
+        "(전) 강남 영단기 강사",
         "TOEIC 990 만점강사",
       ],
     },
@@ -274,7 +274,7 @@ export default function Landing() {
           <div className="mb-8">
             <h3 className="text-2xl font-black text-foreground mb-2">고등부 프로그램</h3>
             <p className="text-muted-foreground italic leading-relaxed">
-              강남 1타의 압도적 강의력 × 시대영재 × 페이지원 데이터 센터의 치밀한 분석 — 고등 영어, 전략이 결과를 바꿉니다. 내신 1등급부터 수능 만점까지 최단 거리 커리큘럼을 제시합니다.
+              강남 현강/인강 출신 원장의 압도적 강의력 × 시대영재 × 페이지원 데이터 센터의 치밀한 분석 — 고등 영어, 전략이 결과를 바꿉니다. 내신 1등급부터 수능 만점까지 최단 거리 커리큘럼을 제시합니다.
             </p>
           </div>
 
@@ -306,7 +306,7 @@ export default function Landing() {
           <h4 className="text-lg font-bold text-foreground mb-5">시대영재 × 페이지원만의 독보적 경쟁력</h4>
           <div className="grid sm:grid-cols-3 gap-4">
             {[
-              { title: '검증된 강남 1타 직강', desc: '(전) 강남 영단기 전 타임 마감의 신화. 수만 명이 선택한 노하우로 대치동 현강 퀄리티를 그대로 전달합니다.' },
+              { title: '검증된 강남 현강/인강 출신 직강', desc: '(전) 강남 영단기 전 타임 마감의 신화. 수만 명이 선택한 노하우로 대치동 현강 퀄리티를 그대로 전달합니다.' },
               { title: '데이터 기반 내신 관리', desc: '학원 자체 데이터 센터에서 추출한 학교별 빈출 어휘·선호 지문·서술형 특징을 바탕으로 가장 효율적인 시험 대비를 진행합니다.' },
               { title: '철저한 피드백 밀착 관리', desc: '매시간 성취도 평가와 개별 피드백으로 부족한 부분을 즉각 보완하는 책임 교육을 실천합니다.' },
             ].map(({ title, desc }) => (
@@ -325,7 +325,7 @@ export default function Landing() {
           <div className="mb-8">
             <h3 className="text-2xl font-black text-foreground mb-2">영재고 재학생 프로그램</h3>
             <p className="text-muted-foreground italic leading-relaxed mb-3">
-              강남 영단기 전 타임 마감의 신화, 광주 영재고 영어를 압도하다 — (전) 영단기 강남 현강 마감 / 해커스 50만+ 뷰의 정우석 원장 직강
+              강남 영단기 전 타임 마감의 신화, 광주 영재고 영어를 압도하다 — (전) 영단기 강남 현강 마감 / (전) 해커스 인강 인기강사 정우석 원장 직강
             </p>
             <p className="text-muted-foreground leading-relaxed">
               영재고 학생들에게 영어는 단순한 교과목이 아닙니다. 수학과 과학에 몰입할 시간을 벌어주는 <strong className="text-foreground">전략적 도구</strong>여야 합니다. 불필요한 시행착오 없이, 가장 빠르고 확실하게 내신 1등급과 공인 성적 면제 조건을 동시에 해결합니다.
@@ -358,7 +358,7 @@ export default function Landing() {
           <div className="grid sm:grid-cols-2 gap-4">
             {[
               { title: '학교별 맞춤 정밀 타격', desc: '광주 영재고 출제 경향을 완벽 분석한 자체 제작 교재. 학교별 내신 지문과 수능 변형 문제를 넘나드는 정독&스킬 강의로 실전 점수 향상을 보장합니다.' },
-              { title: '검증된 강남 1타 노하우', desc: '강남 해커스·영단기 등 메이저 학원에서 검증된 마감 강사의 강의력. 문제의 정답이 보이는 구조적 접근법을 전수합니다.' },
+              { title: '검증된 강남 현강/인강 노하우', desc: '강남 해커스·영단기 등 메이저 학원에서 검증된 마감 강사의 강의력. 문제의 정답이 보이는 구조적 접근법을 전수합니다.' },
             ].map(({ title, desc }) => (
               <div key={title} className="rounded-xl border border-border bg-muted/40 p-5">
                 <p className="font-bold text-foreground mb-2">{title}</p>
@@ -506,12 +506,12 @@ export default function Landing() {
                 <p className="text-xs text-gray-400 mt-1 tracking-wide uppercase">TOEIC 만점</p>
               </div>
               <div className="text-center border-x border-gray-200">
-                <p className="text-xl lg:text-2xl font-black text-[#FF6B00]">50만+</p>
-                <p className="text-xs text-gray-400 mt-1 tracking-wide uppercase">(전)해커스인강</p>
+                <p className="text-xl lg:text-2xl font-black text-[#FF6B00]">해커스</p>
+                <p className="text-xs text-gray-400 mt-1 tracking-wide uppercase">(전)인강 인기강사</p>
               </div>
               <div className="text-center">
-                <p className="text-xl lg:text-2xl font-black text-[#FF6B00]">1타</p>
-                <p className="text-xs text-gray-400 mt-1 tracking-wide uppercase">(전)강남영단기</p>
+                <p className="text-xl lg:text-2xl font-black text-[#FF6B00]">영단기</p>
+                <p className="text-xs text-gray-400 mt-1 tracking-wide uppercase">(전)강남 현강</p>
               </div>
             </div>
 
@@ -697,7 +697,7 @@ export default function Landing() {
               우리는 영어를 가르치지만,<br />아이들은 <span className="tagline-serif-emph text-transparent bg-clip-text bg-gradient-to-r from-[#FF6B00] to-orange-500">더 나은 내일의 한 페이지</span>를 써 내려갑니다.
             </p>
             <p className="text-lg text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-              (전)강남영단기 1타강사 출신 캐나다국적 원장과 함께
+              (전)강남영단기 강사 출신 캐나다국적 원장과 함께
               <br className="hidden md:block" />
               서울대·이화여대·교육학 석사 출신 강사진이 직접 지도합니다.
             </p>
