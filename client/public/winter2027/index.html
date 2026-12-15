@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2027 겨울방학 특강 안내서 | 페이지원영어학원</title>
+<meta name="description" content="페이지원영어학원 2027 겨울방학 특강 시간표와 8주 수업 일정. 1월 4일(월)부터 순차 개강합니다.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="2027 겨울방학 특강 안내서 | 페이지원영어학원">
+<meta property="og:description" content="특강 시간표와 8주 수업 일정을 한눈에 확인하세요. 1월 4일(월)부터 순차 개강.">
+<meta name="theme-color" content="#ff8000">
+<meta name="format-detection" content="telephone=no">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  --navy:#12263d;
+  --orange:#ff8000;
+  --orange-ink:#bf4d00;
+  --tint:#fff1e0;
+  --mist:#eef2f6;
+  --line:#d8dee6;
+  --ink:#16202e;
+  --sub:#566170;
+  --paper:#ffffff;
+  --bar-h:64px;
+  --nav-h:50px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:#e6eaef;color:var(--ink);
+  font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+  font-size:16px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px;border-radius:4px}
+.page{max-width:640px;margin:0 auto;background:var(--paper);min-height:100vh;
+  padding-bottom:calc(var(--bar-h) + env(safe-area-inset-bottom) + 24px)}
+
+/* 표지 */
+.brand{background:var(--orange);padding:14px 20px;display:flex;align-items:center}
+.brand img{height:26px;width:auto;display:block}
+.cover{position:relative;background:var(--navy);color:#fff;padding:36px 20px 40px;overflow:hidden}
+.cover svg{position:absolute;right:-64px;top:6px;width:200px;height:auto;pointer-events:none}
+.cover-season{position:relative;margin:0 0 18px;color:#ffaa4d;font-weight:700;font-size:17px}
+.cover-school{position:relative;margin:0;font-weight:600;font-size:18px}
+.cover h1{position:relative;margin:2px 0 22px;font-size:46px;line-height:1.15;font-weight:800;letter-spacing:-0.02em}
+.cover-when{position:relative;margin:0;font-size:15px;font-weight:500;color:#dfe6ee}
+
+/* 바로가기 */
+.jump{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px solid var(--line);
+  height:var(--nav-h);display:flex;gap:4px;align-items:center;overflow-x:auto;padding:0 12px;
+  scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.jump::-webkit-scrollbar{display:none}
+.jump a{flex:none;text-decoration:none;font-size:15px;font-weight:600;color:var(--sub);
+  padding:7px 12px;border-radius:999px;white-space:nowrap}
+.jump a[aria-current="true"]{background:var(--navy);color:#fff}
+
+/* 구획 */
+.part{padding:34px 20px 8px;scroll-margin-top:var(--nav-h)}
+.part + .part{border-top:8px solid var(--mist)}
+.part-kicker{margin:0 0 4px;color:var(--orange-ink);font-weight:700;font-size:14px}
+.part h2{margin:0 0 10px;font-size:26px;line-height:1.3;font-weight:800;letter-spacing:-0.01em}
+.part-lead{margin:0 0 22px;color:var(--sub);font-size:15.5px}
+.part h3{margin:30px 0 12px;font-size:18px;font-weight:800;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.part h3 small{font-size:13px;font-weight:600;color:var(--sub)}
+.tag{display:inline-block;background:var(--tint);color:var(--orange-ink);font-size:12.5px;font-weight:700;padding:3px 8px;border-radius:4px}
+
+/* 한눈에 보기 */
+.courses{list-style:none;margin:0 0 26px;padding:0;border-top:2px solid var(--navy)}
+.courses > li{border-bottom:1px solid var(--line)}
+.course{display:block;text-decoration:none;padding:18px 0 16px}
+.course-head{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.num{flex:none;display:inline-flex;align-items:center;justify-content:center;width:34px;height:28px;
+  background:var(--navy);color:#fff;font-weight:800;font-size:14px;border-radius:5px;font-variant-numeric:tabular-nums}
+.course-name{font-size:19px;font-weight:800;line-height:1.3}
+.course-time{margin:0 0 6px;color:var(--orange-ink);font-weight:800;font-size:22px;letter-spacing:-0.01em;font-variant-numeric:tabular-nums}
+.course-time.pending{font-size:18px}
+.course-meta{margin:0;color:var(--sub);font-size:14.5px;line-height:1.55}
+.course-meta b{color:var(--ink);font-weight:700}
+.course-more{display:inline-block;margin-top:10px;font-size:14px;font-weight:700;color:var(--navy);
+  border-bottom:1.5px solid var(--navy);padding-bottom:1px}
+.tracks{display:grid;gap:8px;margin:4px 0 10px}
+.track{background:var(--mist);border-radius:8px;padding:12px 14px}
+.track-name{margin:0 0 2px;font-size:14px;font-weight:800}
+.track-name span{font-weight:600;color:var(--sub);font-size:12.5px;margin-left:6px;letter-spacing:0.02em}
+.track .course-time{font-size:20px;margin-bottom:2px}
+.track-who{margin:0;font-size:14px;color:var(--sub)}
+
+/* 수업 정보 */
+.facts{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);
+  border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.facts > div{background:var(--paper);padding:12px 14px}
+.facts dt{font-size:13px;color:var(--sub);font-weight:600}
+.facts dd{margin:2px 0 0;font-size:16px;font-weight:700;line-height:1.4}
+.facts .wide{grid-column:1 / -1}
+.facts dd.time{color:var(--orange-ink);font-size:19px;font-weight:800;font-variant-numeric:tabular-nums}
+
+/* 회차 달력 */
+.sessions{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.sessions li{border:1px solid var(--line);border-radius:8px;padding:8px 4px 9px;text-align:center;line-height:1.3;display:flex;flex-direction:column;justify-content:center}
+.sessions .n{display:block;font-size:12px;font-weight:600;color:var(--sub)}
+.sessions .d{display:block;font-size:15px;font-weight:800;font-variant-numeric:tabular-nums}
+.sessions .mark{background:var(--navy);border-color:var(--navy);color:#fff}
+.sessions .mark .n{color:#c9d4e0}
+.sessions .check{background:var(--mist);border-color:var(--mist)}
+.sessions .off{background:var(--tint);border-color:var(--tint)}
+.sessions .off .n{color:var(--orange-ink);font-weight:800}
+.sessions .off .d{color:var(--orange-ink);text-decoration:line-through;text-decoration-thickness:1.5px}
+
+/* 예비고1 진행 순서 */
+.flow{list-style:none;margin:0;padding:0;position:relative}
+.flow li{position:relative;padding:0 0 18px 26px}
+.flow li::before{content:"";position:absolute;left:4px;top:8px;width:11px;height:11px;border-radius:50%;background:var(--navy)}
+.flow li::after{content:"";position:absolute;left:9px;top:22px;bottom:-6px;width:1.5px;background:var(--line)}
+.flow li:last-child{padding-bottom:0}
+.flow li:last-child::after{display:none}
+.flow li.soft::before{background:var(--orange)}
+.flow-date{display:block;font-size:14px;font-weight:700;color:var(--orange-ink)}
+.flow-what{display:block;font-size:17px;font-weight:800;line-height:1.35}
+.flow-note{display:block;font-size:14px;color:var(--sub)}
+
+.weeks{margin:0;border-top:2px solid var(--navy)}
+.weeks-group{margin:0;padding:9px 0 7px;font-size:14px;font-weight:800;color:var(--navy);border-bottom:1px solid var(--line)}
+.weeks-group ~ .weeks-group{border-top:0}
+.week{display:grid;grid-template-columns:84px 1fr;gap:10px;padding:11px 0;border-bottom:1px solid var(--line)}
+.week-when b{display:block;font-size:15px;font-weight:800;color:var(--orange-ink)}
+.week-when span{display:block;font-size:13px;color:var(--sub);font-variant-numeric:tabular-nums}
+.week-what{margin:0;font-size:15px;line-height:1.5}
+.callout{margin:0;background:var(--tint);color:#7a3200;font-weight:700;font-size:14.5px;line-height:1.5;padding:12px 14px;border-bottom:1px solid var(--line)}
+
+.groups{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.groups li{display:flex;gap:12px;align-items:baseline;border:1px solid var(--line);border-radius:8px;padding:10px 14px;font-size:15.5px;font-weight:600}
+.groups b{flex:none;color:var(--orange-ink);font-weight:800}
+
+/* 꼭 확인하세요 */
+.notes{list-style:none;margin:0 0 26px;padding:0}
+.notes li{position:relative;padding-left:16px;margin:0 0 7px;font-size:15px;line-height:1.55}
+.notes li::before{content:"";position:absolute;left:0;top:0.62em;width:6px;height:6px;background:var(--orange)}
+
+/* 맺음 */
+.closing{padding:26px 20px 10px;border-top:8px solid var(--mist)}
+.closing p{margin:0 0 4px;font-size:15px;color:var(--sub)}
+.closing a{display:inline-block;font-size:28px;font-weight:800;color:var(--navy);text-decoration:none;letter-spacing:0.01em;font-variant-numeric:tabular-nums}
+.closing .school{margin-top:14px;font-weight:700;color:var(--ink)}
+
+/* 하단 고정 버튼 */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid var(--line);
+  padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+.bar-in{max-width:616px;margin:0 auto;display:flex;gap:8px}
+.bar a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;height:44px;border-radius:10px;
+  text-decoration:none;font-weight:800;font-size:16px;white-space:nowrap}
+.bar .call{background:var(--navy);color:#fff;flex:1.7}
+.bar .pdf{border:1.5px solid var(--navy);color:var(--navy)}
+.bar svg{width:18px;height:18px;flex:none}
+
+@media (max-width:359px){
+  .cover h1{font-size:40px}
+  .part h2{font-size:23px}
+  .sessions .d{font-size:14px}
+  .bar a{font-size:14px;gap:6px}
+  .bar svg{width:16px;height:16px}
+}
+@media (min-width:560px){
+  .cover{padding:52px 32px 56px}
+  .cover svg{width:290px;right:-10px}
+  .cover h1{font-size:60px}
+  .brand,.part,.closing{padding-left:32px;padding-right:32px}
+  .tracks{grid-template-columns:1fr 1fr}
+  .groups{grid-template-columns:1fr 1fr}
+  .sessions{grid-template-columns:repeat(8,1fr)}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.bar,.jump{display:none}.page{padding-bottom:0}}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <div class="brand"><img src="data:image/png;base64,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" alt="페이지원" width="260" height="72"></div>
+    <div class="cover">
+      <svg viewBox="0 0 210 230" fill="none" aria-hidden="true">
+        <g stroke="#ffffff" stroke-opacity=".2" stroke-width="1.4">
+          <path d="M96 62 L206 22 V214 L96 176 Z"/>
+          <path d="M74 80 L184 44 V226 L74 190 Z"/>
+          <path d="M52 98 L162 66 V238 L52 204 Z"/>
+          <path d="M30 116 L140 88 V250 L30 218 Z"/>
+        </g>
+        <path d="M112 0 L132 8 V78 L112 70 Z" fill="#ff8000"/>
+      </svg>
+      <p class="cover-season">2027 겨울방학</p>
+      <p class="cover-school">페이지원영어학원</p>
+      <h1>특강 안내서</h1>
+      <p class="cover-when">1월 4일(월)부터 순차 개강, 8주 과정</p>
+    </div>
+  </header>
+
+  <nav class="jump" aria-label="강좌 바로가기">
+    <a href="#timetable">시간표</a>
+    <a href="#grammar">문법</a>
+    <a href="#high1">예비고1</a>
+    <a href="#mid1">예비중1</a>
+    <a href="#reading">구문독해</a>
+  </nav>
+
+  <main>
+
+  <!-- 한눈에 보기 -->
+  <section class="part" id="timetable">
+    <p class="part-kicker">강좌별 주간 시간표</p>
+    <h2>겨울방학 특강 시간표 한눈에 보기</h2>
+    <p class="part-lead">1월 4일(월)부터 순차 개강합니다. 강좌를 누르면 8주 동안의 수업 일정을 볼 수 있습니다.</p>
+
+    <ul class="courses">
+      <li>
+        <a class="course" href="#grammar">
+          <div class="course-head"><span class="num">01</span><span class="course-name">두 달 완성 문법 특강</span></div>
+          <p class="course-time">화·목 14:00 ~ 16:00</p>
+          <p class="course-meta"><b>1월 5일(화) 개강</b>, 담당 김명근<br>기초 레벨테스트 통과자, 학년 제한 없음<br>학원 자체 교재 사용, 8주 15회</p>
+          <span class="course-more">8주 일정 보기</span>
+        </a>
+      </li>
+      <li>
+        <a class="course" href="#high1">
+          <div class="course-head"><span class="num">02</span><span class="course-name">예비고1 남구권 학교별 영어 특강</span></div>
+          <p class="course-time pending">요일·시간 추후 공지</p>
+          <p class="course-meta"><b>1월 5일(화) 개강</b>, 담당 이민준·정우석·고은채<br>남구권 고등학교 진학을 앞둔 중3<br>공통반 수업 후 배정 학교에 따라 4개 반 편성</p>
+          <span class="course-more">8주 일정 보기</span>
+        </a>
+      </li>
+      <li>
+        <a class="course" href="#mid1">
+          <div class="course-head"><span class="num">03</span><span class="course-name">예비중1 시작반</span></div>
+          <p class="course-time">화·목 16:00 ~ 18:00</p>
+          <p class="course-meta"><b>1월 5일(화) 개강</b>, 담당 김명근<br>중학교 입학을 앞둔 예비중1<br>8주 15회, 2월 25일(목) 종강</p>
+          <span class="course-more">8주 일정 보기</span>
+        </a>
+      </li>
+      <li>
+        <a class="course" href="#reading">
+          <div class="course-head"><span class="num">04</span><span class="course-name">구문독해 특강</span></div>
+          <div class="tracks">
+            <div class="track">
+              <p class="track-name">기본<span>PAGE CORE</span></p>
+              <p class="course-time">월·수 13:30 ~ 15:30</p>
+              <p class="track-who">중등 상위권 ~ 예비고1</p>
+            </div>
+            <div class="track">
+              <p class="track-name">심화<span>PAGE INTENSIVE</span></p>
+              <p class="course-time">월·수 16:00 ~ 18:00</p>
+              <p class="track-who">중등 최상위권 ~ 예비고2 및 고등학생</p>
+            </div>
+          </div>
+          <p class="course-meta"><b>1월 4일(월) 개강</b>, 담당 이응찬<br>8주 15회, 7회차 중간 점검, 15회차 종합 평가 및 개별 피드백</p>
+          <span class="course-more">8주 일정 보기</span>
+        </a>
+      </li>
+    </ul>
+
+  </section>
+
+  <!-- 01 문법 -->
+  <section class="part" id="grammar">
+    <p class="part-kicker">01 문법 집중 과정</p>
+    <h2>두 달 완성 문법 특강</h2>
+    <p class="part-lead">학년 제한 없이 기초 레벨테스트를 통과하면 수강할 수 있습니다.</p>
+
+    <dl class="facts">
+      <div class="wide"><dt>수업 요일·시간</dt><dd class="time">화·목 14:00 ~ 16:00</dd></div>
+      <div class="wide"><dt>수업 기간</dt><dd>1월 5일(화) ~ 2월 25일(목)</dd></div>
+      <div><dt>수업 횟수</dt><dd>8주 15회, 회당 120분</dd></div>
+      <div><dt>담당 강사</dt><dd>김명근</dd></div>
+    </dl>
+
+    <h3>수업 일정 <small>1월 5일(화) ~ 2월 25일(목)</small></h3>
+    <ol class="sessions">
+      <li class="mark"><span class="n">1회 개강</span><span class="d">1/5(화)</span></li>
+      <li><span class="n">2회</span><span class="d">1/7(목)</span></li>
+      <li><span class="n">3회</span><span class="d">1/12(화)</span></li>
+      <li><span class="n">4회</span><span class="d">1/14(목)</span></li>
+      <li><span class="n">5회</span><span class="d">1/19(화)</span></li>
+      <li><span class="n">6회</span><span class="d">1/21(목)</span></li>
+      <li><span class="n">7회</span><span class="d">1/26(화)</span></li>
+      <li><span class="n">8회</span><span class="d">1/28(목)</span></li>
+      <li><span class="n">9회</span><span class="d">2/2(화)</span></li>
+      <li><span class="n">10회</span><span class="d">2/4(목)</span></li>
+      <li class="off"><span class="n">설 연휴 휴강</span><span class="d">2/9(화)</span></li>
+      <li><span class="n">11회</span><span class="d">2/11(목)</span></li>
+      <li><span class="n">12회</span><span class="d">2/16(화)</span></li>
+      <li><span class="n">13회</span><span class="d">2/18(목)</span></li>
+      <li><span class="n">14회</span><span class="d">2/23(화)</span></li>
+      <li class="mark"><span class="n">15회 종강</span><span class="d">2/25(목)</span></li>
+    </ol>
+
+    <h3>꼭 확인하세요</h3>
+    <ul class="notes">
+      <li>페이지원영어학원 자체 교재를 사용합니다. 추가 교재는 추후 안내합니다.</li>
+    </ul>
+  </section>
+
+  <!-- 02 예비고1 -->
+  <section class="part" id="high1">
+    <p class="part-kicker">02 공통반에서 학교별 A~D반으로</p>
+    <h2>예비고1 남구권 학교별 영어 특강</h2>
+    <p class="part-lead">학교 배정 전에는 공통반에서, 배정 후에는 학교별 A~D반에서 수업합니다.</p>
+
+    <ol class="flow">
+      <li>
+        <span class="flow-date">1월 5일(화)</span>
+        <span class="flow-what">공통반 개강</span>
+        <span class="flow-note">1~3주차, 전원 한 반</span>
+      </li>
+      <li class="soft">
+        <span class="flow-date">1월 21일(목)</span>
+        <span class="flow-what">학교 배정 발표 예정</span>
+        <span class="flow-note">1월 23일(토)까지 반 안내</span>
+      </li>
+      <li>
+        <span class="flow-date">1월 25일(월)</span>
+        <span class="flow-what">학교별 수업 시작</span>
+        <span class="flow-note">4~8주차, A~D반</span>
+      </li>
+    </ol>
+
+    <h3>주차별 수업 내용 <small>수업 요일·시간과 반별 담당 강사는 추후 공지</small></h3>
+    <div class="weeks">
+      <p class="weeks-group">공통반</p>
+      <div class="week"><div class="week-when"><b>1주</b><span>1/5 ~ 1/9</span></div><p class="week-what">진단 테스트와 시험 문항 수, 배점, 서술형 비중 분석</p></div>
+      <div class="week"><div class="week-when"><b>2주</b><span>1/11 ~ 1/16</span></div><p class="week-what">객관식 유형 분석과 어법·어휘·빈칸·순서·문장 삽입 연습</p></div>
+      <div class="week"><div class="week-when"><b>3주</b><span>1/18 ~ 1/20</span></div><p class="week-what">조건에 맞는 영작, 요약문 완성, 공통반 마무리 테스트</p></div>
+      <p class="callout">1월 22일(금)까지 배정 학교를 학원에 알려 주시면 1월 23일(토)까지 소속 반을 안내합니다.</p>
+      <p class="weeks-group">학교별 반</p>
+      <div class="week"><div class="week-when"><b>4주</b><span>1/25 ~ 1/30</span></div><p class="week-what">고1 1학기 중간고사 유형과 배점, 서술형 문항 분석</p></div>
+      <div class="week"><div class="week-when"><b>5주</b><span>2/1 ~ 2/6</span></div><p class="week-what">고1 1학기 기말고사 기출문제 분석</p></div>
+      <div class="week"><div class="week-when"><b>6주</b><span>2/8 ~ 2/13</span></div><p class="week-what">배정 학교의 서술형 기출문제 분석과 답안 작성</p></div>
+      <div class="week"><div class="week-when"><b>7주</b><span>2/15 ~ 2/20</span></div><p class="week-what">학교별 기출 변형 문제 풀이</p></div>
+      <div class="week"><div class="week-when"><b>8주</b><span>2/22 ~ 2/27</span></div><p class="week-what">학교별 실전 모의시험과 개별 결과 상담</p></div>
+    </div>
+
+    <h3>학교별 반 편성 <span class="tag">2026년 편성 예시</span></h3>
+    <ul class="groups">
+      <li><b>A반</b>수피아여고 · 살레시오여고</li>
+      <li><b>B반</b>설월여고 · 동아여고</li>
+      <li><b>C반</b>문성고 · 인성고</li>
+      <li><b>D반</b>석산고 · 조대부고</li>
+    </ul>
+
+    <h3>꼭 확인하세요</h3>
+    <ul class="notes">
+      <li>담당 강사는 이민준·정우석·고은채 선생님입니다.</li>
+      <li>같은 반에서도 학교별로 기출 자료와 모의시험을 따로 제공합니다.</li>
+      <li>위 8개 학교 외에 다른 학교로 배정된 학생에게는 개별 상담을 통해 반을 안내합니다.</li>
+      <li>교육청 발표 일정에 따라 반 편성과 학교별 수업 시작일이 달라질 수 있습니다.</li>
+    </ul>
+  </section>
+
+  <!-- 03 예비중1 -->
+  <section class="part" id="mid1">
+    <p class="part-kicker">03 중등 영어 입문</p>
+    <h2>예비중1 시작반</h2>
+    <p class="part-lead">중학교 입학을 앞둔 예비중1 학생을 위한 중등 영어 입문 과정입니다.</p>
+
+    <dl class="facts">
+      <div class="wide"><dt>수업 요일·시간</dt><dd class="time">화·목 16:00 ~ 18:00</dd></div>
+      <div class="wide"><dt>수업 기간</dt><dd>1월 5일(화) ~ 2월 25일(목)</dd></div>
+      <div><dt>수업 횟수</dt><dd>8주 15회, 회당 120분</dd></div>
+      <div><dt>담당 강사</dt><dd>김명근</dd></div>
+    </dl>
+
+    <h3>수업 일정 <small>1월 5일(화) ~ 2월 25일(목)</small></h3>
+    <ol class="sessions">
+      <li class="mark"><span class="n">1회 개강</span><span class="d">1/5(화)</span></li>
+      <li><span class="n">2회</span><span class="d">1/7(목)</span></li>
+      <li><span class="n">3회</span><span class="d">1/12(화)</span></li>
+      <li><span class="n">4회</span><span class="d">1/14(목)</span></li>
+      <li><span class="n">5회</span><span class="d">1/19(화)</span></li>
+      <li><span class="n">6회</span><span class="d">1/21(목)</span></li>
+      <li><span class="n">7회</span><span class="d">1/26(화)</span></li>
+      <li><span class="n">8회</span><span class="d">1/28(목)</span></li>
+      <li><span class="n">9회</span><span class="d">2/2(화)</span></li>
+      <li><span class="n">10회</span><span class="d">2/4(목)</span></li>
+      <li class="off"><span class="n">설 연휴 휴강</span><span class="d">2/9(화)</span></li>
+      <li><span class="n">11회</span><span class="d">2/11(목)</span></li>
+      <li><span class="n">12회</span><span class="d">2/16(화)</span></li>
+      <li><span class="n">13회</span><span class="d">2/18(목)</span></li>
+      <li><span class="n">14회</span><span class="d">2/23(화)</span></li>
+      <li class="mark"><span class="n">15회 종강</span><span class="d">2/25(목)</span></li>
+    </ol>
+
+    <h3>꼭 확인하세요</h3>
+    <ul class="notes">
+      <li>3월 개학 후에는 수업 시간을 조정할 수 있습니다.</li>
+    </ul>
+  </section>
+
+  <!-- 04 구문독해 -->
+  <section class="part" id="reading">
+    <p class="part-kicker">04 PAGE CORE / PAGE INTENSIVE</p>
+    <h2>구문독해 특강 (기본·심화)</h2>
+    <p class="part-lead">매주 월요일과 수요일에 학생의 독해 수준에 맞춰 기본반과 심화반으로 나누어 수업합니다.</p>
+
+    <div class="tracks">
+      <div class="track">
+        <p class="track-name">기본<span>PAGE CORE</span></p>
+        <p class="course-time">월·수 13:30 ~ 15:30</p>
+        <p class="track-who">대상 중등 상위권 ~ 예비고1</p>
+      </div>
+      <div class="track">
+        <p class="track-name">심화<span>PAGE INTENSIVE</span></p>
+        <p class="course-time">월·수 16:00 ~ 18:00</p>
+        <p class="track-who">대상 중등 최상위권 ~ 예비고2 및 고등학생</p>
+      </div>
+    </div>
+    <dl class="facts">
+      <div><dt>개강</dt><dd>1월 4일(월)</dd></div>
+      <div><dt>담당 강사</dt><dd>이응찬</dd></div>
+      <div class="wide"><dt>수업 횟수</dt><dd>8주 15회, 회당 120분</dd></div>
+    </dl>
+
+    <h3>수업 일정 <small>기본·심화 공통, 1월 4일(월) ~ 2월 24일(수)</small></h3>
+    <ol class="sessions">
+      <li class="mark"><span class="n">1회 개강</span><span class="d">1/4(월)</span></li>
+      <li><span class="n">2회</span><span class="d">1/6(수)</span></li>
+      <li><span class="n">3회</span><span class="d">1/11(월)</span></li>
+      <li><span class="n">4회</span><span class="d">1/13(수)</span></li>
+      <li><span class="n">5회</span><span class="d">1/18(월)</span></li>
+      <li><span class="n">6회</span><span class="d">1/20(수)</span></li>
+      <li class="check"><span class="n">7회 중간 점검</span><span class="d">1/25(월)</span></li>
+      <li><span class="n">8회</span><span class="d">1/27(수)</span></li>
+      <li><span class="n">9회</span><span class="d">2/1(월)</span></li>
+      <li><span class="n">10회</span><span class="d">2/3(수)</span></li>
+      <li class="off"><span class="n">설 연휴 휴강</span><span class="d">2/8(월)</span></li>
+      <li><span class="n">11회</span><span class="d">2/10(수)</span></li>
+      <li><span class="n">12회</span><span class="d">2/15(월)</span></li>
+      <li><span class="n">13회</span><span class="d">2/17(수)</span></li>
+      <li><span class="n">14회</span><span class="d">2/22(월)</span></li>
+      <li class="mark"><span class="n">15회 종합 평가</span><span class="d">2/24(수)</span></li>
+    </ol>
+
+    <h3>꼭 확인하세요</h3>
+    <ul class="notes">
+      <li>1월 25일(월) 7회차에 중간 점검을 합니다.</li>
+      <li>2월 24일(수) 15회차에는 종합 평가 후 학생별로 피드백을 제공합니다.</li>
+    </ul>
+  </section>
+
+  </main>
+
+  <footer class="closing">
+    <p>정규반 시간표는 학원으로 문의해 주세요.</p>
+    <p>수강 문의</p>
+    <a href="tel:0624560990">062-456-0990</a>
+    <p class="school">페이지원영어학원</p>
+  </footer>
+</div>
+
+<div class="bar">
+  <div class="bar-in">
+    <a class="call" href="tel:0624560990">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+      전화 문의 062-456-0990
+    </a>
+    <a class="pdf" href="guide.pdf" download="페이지원영어학원_2027_겨울방학_특강_안내서.pdf">PDF 받기</a>
+  </div>
+</div>
+
+<script>
+(function(){
+  var links = [].slice.call(document.querySelectorAll('.jump a'));
+  var jump = document.querySelector('.jump');
+  var parts = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function setCurrent(i){
+    links.forEach(function(a, k){
+      if (k === i) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+    });
+    var a = links[i];
+    if (a && jump.scrollTo) {
+      jump.scrollTo({ left: a.offsetLeft - (jump.clientWidth - a.offsetWidth) / 2, behavior: 'smooth' });
+    }
+  }
+  var current = -1;
+  function onScroll(){
+    var line = jump.getBoundingClientRect().bottom + 24, found = -1;
+    for (var i = 0; i < parts.length; i++) {
+      if (parts[i].getBoundingClientRect().top <= line) found = i;
+    }
+    if (found !== current) { current = found; setCurrent(found); }
+  }
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if (ticking) return; ticking = true;
+    requestAnimationFrame(function(){ ticking = false; onScroll(); });
+  }, { passive: true });
+  onScroll();
+})();
+</script>
+</body>
+</html>
