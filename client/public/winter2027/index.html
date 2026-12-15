@@ -51,11 +51,11 @@ a{color:inherit}
 
 /* 바로가기 */
 .jump{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px solid var(--line);
-  height:var(--nav-h);display:flex;gap:4px;align-items:center;overflow-x:auto;padding:0 12px;
+  height:var(--nav-h);display:flex;gap:2px;align-items:center;justify-content:space-between;overflow-x:auto;padding:0 10px;
   scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .jump::-webkit-scrollbar{display:none}
-.jump a{flex:none;text-decoration:none;font-size:15px;font-weight:600;color:var(--sub);
-  padding:7px 12px;border-radius:999px;white-space:nowrap}
+.jump a{flex:none;text-decoration:none;font-size:clamp(13px,3.6vw,15px);font-weight:600;color:var(--sub);
+  padding:7px 9px;border-radius:999px;white-space:nowrap}
 .jump a[aria-current="true"]{background:var(--navy);color:#fff}
 
 /* 구획 */
@@ -99,10 +99,10 @@ a{color:inherit}
 .facts dd.time{color:var(--orange-ink);font-size:19px;font-weight:800;font-variant-numeric:tabular-nums}
 
 /* 회차 달력 */
-.sessions{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
-.sessions li{border:1px solid var(--line);border-radius:8px;padding:8px 4px 9px;text-align:center;line-height:1.3;display:flex;flex-direction:column;justify-content:center}
+.sessions{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;overflow-wrap:normal}
+.sessions li{border:1px solid var(--line);border-radius:8px;padding:8px 2px 9px;text-align:center;line-height:1.3;display:flex;flex-direction:column;justify-content:center}
 .sessions .n{display:block;font-size:12px;font-weight:600;color:var(--sub)}
-.sessions .d{display:block;font-size:15px;font-weight:800;font-variant-numeric:tabular-nums}
+.sessions .d{display:block;font-size:clamp(12.5px,3.7vw,15px);font-weight:800;white-space:nowrap;letter-spacing:-0.02em}
 .sessions .mark{background:var(--navy);border-color:var(--navy);color:#fff}
 .sessions .mark .n{color:#c9d4e0}
 .sessions .check{background:var(--mist);border-color:var(--mist)}
@@ -159,7 +159,6 @@ a{color:inherit}
 @media (max-width:359px){
   .cover h1{font-size:40px}
   .part h2{font-size:23px}
-  .sessions .d{font-size:14px}
   .bar a{font-size:14px;gap:6px}
   .bar svg{width:16px;height:16px}
 }
@@ -170,7 +169,6 @@ a{color:inherit}
   .brand,.part,.closing{padding-left:32px;padding-right:32px}
   .tracks{grid-template-columns:1fr 1fr}
   .groups{grid-template-columns:1fr 1fr}
-  .sessions{grid-template-columns:repeat(8,1fr)}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.bar,.jump{display:none}.page{padding-bottom:0}}
@@ -200,10 +198,9 @@ a{color:inherit}
 
   <nav class="jump" aria-label="강좌 바로가기">
     <a href="#timetable">시간표</a>
-    <a href="#grammar">문법</a>
-    <a href="#high1">예비고1</a>
-    <a href="#mid1">예비중1</a>
-    <a href="#reading">구문독해</a>
+    <a href="#grammar">문법 2달완성</a>
+    <a href="#high1">예비고1특강</a>
+    <a href="#reading">구문독해 특강</a>
   </nav>
 
   <main>
@@ -232,29 +229,10 @@ a{color:inherit}
         </a>
       </li>
       <li>
-        <a class="course" href="#mid1">
-          <div class="course-head"><span class="num">03</span><span class="course-name">예비중1 시작반</span></div>
-          <p class="course-time">화·목 16:00 ~ 18:00</p>
-          <p class="course-meta"><b>1월 5일(화) 개강</b>, 담당 김명근<br>중학교 입학을 앞둔 예비중1<br>8주 15회, 2월 25일(목) 종강</p>
-          <span class="course-more">8주 일정 보기</span>
-        </a>
-      </li>
-      <li>
         <a class="course" href="#reading">
-          <div class="course-head"><span class="num">04</span><span class="course-name">구문독해 특강</span></div>
-          <div class="tracks">
-            <div class="track">
-              <p class="track-name">기본<span>PAGE CORE</span></p>
-              <p class="course-time">월·수 13:30 ~ 15:30</p>
-              <p class="track-who">중등 상위권 ~ 예비고1</p>
-            </div>
-            <div class="track">
-              <p class="track-name">심화<span>PAGE INTENSIVE</span></p>
-              <p class="course-time">월·수 16:00 ~ 18:00</p>
-              <p class="track-who">중등 최상위권 ~ 예비고2 및 고등학생</p>
-            </div>
-          </div>
-          <p class="course-meta"><b>1월 4일(월) 개강</b>, 담당 이응찬<br>8주 15회, 7회차 중간 점검, 15회차 종합 평가 및 개별 피드백</p>
+          <div class="course-head"><span class="num">03</span><span class="course-name">구문독해 특강 (기본반/심화반)</span></div>
+          <p class="course-time">월·수 16:00 ~ 18:00</p>
+          <p class="course-meta"><b>1월 4일(월) 개강</b>, 담당 이응찬<br>중등 ~ 예비고1 중위권<br>8주 15회, 7회차 중간 점검, 15회차 종합 평가 및 개별 피드백</p>
           <span class="course-more">8주 일정 보기</span>
         </a>
       </li>
@@ -359,68 +337,19 @@ a{color:inherit}
     </ul>
   </section>
 
-  <!-- 03 예비중1 -->
-  <section class="part" id="mid1">
-    <p class="part-kicker">03 중등 영어 입문</p>
-    <h2>예비중1 시작반</h2>
-    <p class="part-lead">중학교 입학을 앞둔 예비중1 학생을 위한 중등 영어 입문 과정입니다.</p>
-
-    <dl class="facts">
-      <div class="wide"><dt>수업 요일·시간</dt><dd class="time">화·목 16:00 ~ 18:00</dd></div>
-      <div class="wide"><dt>수업 기간</dt><dd>1월 5일(화) ~ 2월 25일(목)</dd></div>
-      <div><dt>수업 횟수</dt><dd>8주 15회, 회당 120분</dd></div>
-      <div><dt>담당 강사</dt><dd>김명근</dd></div>
-    </dl>
-
-    <h3>수업 일정 <small>1월 5일(화) ~ 2월 25일(목)</small></h3>
-    <ol class="sessions">
-      <li class="mark"><span class="n">1회 개강</span><span class="d">1/5(화)</span></li>
-      <li><span class="n">2회</span><span class="d">1/7(목)</span></li>
-      <li><span class="n">3회</span><span class="d">1/12(화)</span></li>
-      <li><span class="n">4회</span><span class="d">1/14(목)</span></li>
-      <li><span class="n">5회</span><span class="d">1/19(화)</span></li>
-      <li><span class="n">6회</span><span class="d">1/21(목)</span></li>
-      <li><span class="n">7회</span><span class="d">1/26(화)</span></li>
-      <li><span class="n">8회</span><span class="d">1/28(목)</span></li>
-      <li><span class="n">9회</span><span class="d">2/2(화)</span></li>
-      <li><span class="n">10회</span><span class="d">2/4(목)</span></li>
-      <li class="off"><span class="n">설 연휴 휴강</span><span class="d">2/9(화)</span></li>
-      <li><span class="n">11회</span><span class="d">2/11(목)</span></li>
-      <li><span class="n">12회</span><span class="d">2/16(화)</span></li>
-      <li><span class="n">13회</span><span class="d">2/18(목)</span></li>
-      <li><span class="n">14회</span><span class="d">2/23(화)</span></li>
-      <li class="mark"><span class="n">15회 종강</span><span class="d">2/25(목)</span></li>
-    </ol>
-
-    <h3>꼭 확인하세요</h3>
-    <ul class="notes">
-      <li>3월 개학 후에는 수업 시간을 조정할 수 있습니다.</li>
-      <li>설 연휴 휴강에 대한 보강은 반별로 추후 개별 공지합니다.</li>
-    </ul>
-  </section>
-
-  <!-- 04 구문독해 -->
+  <!-- 03 구문독해 -->
   <section class="part" id="reading">
-    <p class="part-kicker">04 PAGE CORE / PAGE INTENSIVE</p>
-    <h2>구문독해 특강 (기본·심화)</h2>
-    <p class="part-lead">매주 월요일과 수요일에 학생의 독해 수준에 맞춰 기본반과 심화반으로 나누어 수업합니다.</p>
+    <p class="part-kicker">03 구문 분석과 정확한 해석</p>
+    <h2>구문독해 특강 (기본반/심화반)</h2>
+    <p class="part-lead">해석을 감으로만 하는 것이 아니라, 문장 구조를 보고 정확하게 해석할 수 있어야 독해 실력 향상을 이끌어 낼 수 있습니다. 학생의 독해 수준에 맞춰 기본반과 심화반으로 나누어 수업합니다.</p>
 
-    <div class="tracks">
-      <div class="track">
-        <p class="track-name">기본<span>PAGE CORE</span></p>
-        <p class="course-time">월·수 13:30 ~ 15:30</p>
-        <p class="track-who">대상 중등 상위권 ~ 예비고1</p>
-      </div>
-      <div class="track">
-        <p class="track-name">심화<span>PAGE INTENSIVE</span></p>
-        <p class="course-time">월·수 16:00 ~ 18:00</p>
-        <p class="track-who">대상 중등 최상위권 ~ 예비고2 및 고등학생</p>
-      </div>
-    </div>
     <dl class="facts">
-      <div><dt>개강</dt><dd>1월 4일(월)</dd></div>
+      <div class="wide"><dt>수업 요일·시간</dt><dd class="time">월·수 16:00 ~ 18:00</dd></div>
+      <div class="wide"><dt>대상</dt><dd>중등 ~ 예비고1 중위권</dd></div>
+      <div><dt>반 구성</dt><dd>기본반 / 심화반</dd></div>
       <div><dt>담당 강사</dt><dd>이응찬</dd></div>
-      <div class="wide"><dt>수업 횟수</dt><dd>8주 15회, 회당 120분</dd></div>
+      <div><dt>개강</dt><dd>1월 4일(월)</dd></div>
+      <div><dt>수업 횟수</dt><dd>8주 15회, 회당 120분</dd></div>
     </dl>
 
     <h3>수업 일정 <small>기본·심화 공통, 1월 4일(월) ~ 2월 24일(수)</small></h3>
